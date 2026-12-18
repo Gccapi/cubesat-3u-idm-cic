@@ -61,9 +61,9 @@ Prototypage numérique et dimensionnement d'un **CubeSat 3U d'observation optiqu
 ├── README.md
 ├── SP518_Final.idm            # Modèle 3D & base de données IDM-CIC / IDM-View
 ├── SP518_Bilans.xlsx          # Bilans de masse, puissance, stockage, débit & centrage
-└── views/
-    ├── Etat1_2D.png / Etat1_3D.png
-    ├── Etat2_2D.png / Etat2_3D.png
-    ├── Etat3_2D.png / Etat3_3D.png
+└── Views/
+    ├── Etat_1_2D.png / Etat1_3D.png
+    ├── Etat_2_2D.png / Etat2_3D.png
+    ├── Etat_3_2D.png / Etat3_3D.png
     ├── IdmView_Etats.mp4
     └── legende.txt
