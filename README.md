@@ -50,8 +50,9 @@ Prototypage numérique et dimensionnement d'un **CubeSat 3U d'observation optiqu
 ## Conclusions & Limites de la mission
 * **Faisabilité confirmée :** L'architecture retenue respecte l'ensemble des exigences mécaniques, électriques, de stockage et de transmission radio pour un profil d'observation de **10 min/orbite**.
 * **Facteur dimensionnant (énergie) :** La puissance disponible avec 4 grandes faces solaires actives (**17,35 W EOL**) constitue le principal facteur limitant. Au-delà d'environ **12,5 min d'observation par orbite**, le bilan énergétique orbital devient déficitaire.
-* **Marges de masse et évolution :** La masse totale (**2,581 kg** avec 5 % de marge COTS) laisse une marge confortable de plus de **3,4 kg** sous la limite lanceur de 6,00 kg. En phase préliminaire, ce budget équipements n'inclut pas encore le harnais électrique, la visserie/entretoises ni le blindage thermique, qui s'intègrent aisément dans cette réserve.
+* **Marges de masse et évolution :** La masse totale (**2,581 kg** avec 5 % de marge COTS) laisse une marge confortable de plus de 3,4 kg sous la limite lanceur de 6,00 kg. En phase préliminaire, ce budget équipements n'inclut pas encore le harnais électrique, la visserie/entretoises ni le blindage thermique, qui s'intègrent facilement dans cette limite.
 * **Intégration mécanique & thermique :** Les déploiements de l'antenne (`+Z`) et des ailes solaires (`±X`) sont orthogonaux et sans interférence avec le champ de vue nadir de la caméra (`-Z`). Le maintien de la batterie Li-ion au-dessus de 0 °C en charge est assuré par le chauffage intégré à la `BP4`.
+* **Axe d'amélioration (architecture solaire) :** Dans cette maquette d'avant-projet, les 4 faces solaires actives ont été modélisées dans une configuration asymétrique (3 + 1) pour valider la surface énergétique et l'absence de collision. En phase de conception détaillée, une architecture **symétrique 2 + 2 ailes déployables** serait très probablement privilégiée afin d'optimiser le centrage, équilibrer la matrice d'inertie et minimiser les couples perturbateurs sur l'ADCS.
 
 ---
 
