@@ -40,7 +40,7 @@ Prototypage numérique et dimensionnement d'un **CubeSat 3U d'observation optiqu
 
 | État 1 — Intégration interne | État 2 — Satellite fermé (rangé) | État 3 — Configuration déployée |
 | :---: | :---: | :---: |
-| ![État 1](views/Etat1_3D.png) | ![État 2](views/Etat2_3D.png) | ![État 3](views/Etat3_3D.png) |
+| ![État 1](views/Etat_1_3D.png) | ![État 2](views/Etat_2_3D.png) | ![État 3](views/Etat_3_3D.png) |
 | Structure semi-transparente & pile électronique interne (OBC, ADCS, PCDU, BP4, TTC, caméra) | Enveloppe 3U fermée avant déploiement, antenne sur `+Z` | 4 faces solaires actives déployées symétriquement sans obstruction |
 
 > Une vidéo de revue 3D (`IdmView_Etats.mp4`) ainsi que les vues 2D/3D et le fichier `legende.txt` sont disponibles dans le dossier [`views/`](views/).
